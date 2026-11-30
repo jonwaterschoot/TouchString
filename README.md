@@ -1,5 +1,9 @@
 # This is TouchString
 
+> **Personal fork of [Synthux-Academy/TouchString](https://github.com/Synthux-Academy/TouchString).** Experimental changes live on two branches while being tested on hardware:
+> - [`fix/pitch-gain-compensation`](https://github.com/jonwaterschoot/TouchString/tree/fix/pitch-gain-compensation): pitch tuning across Brightness and Timbre, pad lockup and double-trigger fixes, chord crackle fix, and smoother gain headroom on sustained chords.
+> - [`midi-notes-mpe`](https://github.com/jonwaterschoot/TouchString/tree/midi-notes-mpe): builds on `fix/pitch-gain-compensation` and adds chromatic USB MIDI notes, MPE (per-voice bend, pressure, and brightness slide), and external bow/dampen/sustain CCs.
+
 Polyphonic physical modeling string synthesizer for the Synthux Touch synthesizer and Daisy Seed.
 
 ## Controls
