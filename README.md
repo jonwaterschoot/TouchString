@@ -1,8 +1,9 @@
 # This is TouchString
 
-> **Personal fork of [Synthux-Academy/TouchString](https://github.com/Synthux-Academy/TouchString).** Experimental changes live on two branches while being tested on hardware:
-> - [`fix/pitch-gain-compensation`](https://github.com/jonwaterschoot/TouchString/tree/fix/pitch-gain-compensation): pitch tuning across Brightness and Timbre, pad lockup and double-trigger fixes, chord crackle fix, and smoother gain headroom on sustained chords.
-> - [`midi-notes-mpe`](https://github.com/jonwaterschoot/TouchString/tree/midi-notes-mpe): builds on `fix/pitch-gain-compensation` and adds chromatic USB MIDI notes, MPE (per-voice bend, pressure, and brightness slide), and external bow/dampen/sustain CCs.
+> **Personal fork of [Synthux-Academy/TouchString](https://github.com/Synthux-Academy/TouchString).** Changes live on three branches with open upstream PRs:
+> - [`docs/fix-s37-reverb-readme`](https://github.com/jonwaterschoot/TouchString/tree/docs/fix-s37-reverb-readme) ([PR #7](https://github.com/Synthux-Academy/TouchString/pull/7)): removes the incorrect Reverb Mix note from S37 in the README and UI spec.
+> - [`fix/pitch-gain-compensation`](https://github.com/jonwaterschoot/TouchString/tree/fix/pitch-gain-compensation) ([PR #8](https://github.com/Synthux-Academy/TouchString/pull/8)): pitch tuning across Brightness and Timbre, pad lockup and double-trigger fixes, chord crackle fix, and smoother gain headroom on sustained chords.
+> - [`midi-notes-mpe`](https://github.com/jonwaterschoot/TouchString/tree/midi-notes-mpe) ([PR #9](https://github.com/Synthux-Academy/TouchString/pull/9)): builds on `fix/pitch-gain-compensation` and adds chromatic USB MIDI notes, MPE (per-voice bend, pressure, and brightness slide), and external bow/dampen/sustain CCs.
 
 Polyphonic physical modeling string synthesizer for the Synthux Touch synthesizer and Daisy Seed.
 
